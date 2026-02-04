@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Data (avoid uploading huge files)
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# OS junk
+.DS_Store
+Thumbs.db
